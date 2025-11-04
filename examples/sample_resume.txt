@@ -1,0 +1,63 @@
+JOHN DOE
+john.doe@email.com | (555) 123-4567 | San Francisco, CA
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+PROFESSIONAL SUMMARY
+Software Engineer with 5 years of experience building scalable web applications and cloud infrastructure. Passionate about clean code, performance optimization, and mentoring junior developers.
+
+EXPERIENCE
+
+Senior Software Engineer | Tech Innovations Inc. | San Francisco, CA
+January 2021 - Present
+• Architected and developed microservices platform serving 2M+ daily active users
+• Improved API response time by 45% through database optimization and caching strategies
+• Led team of 4 engineers in migrating legacy monolith to modern cloud architecture
+• Reduced infrastructure costs by $120,000 annually through AWS resource optimization
+• Mentored 3 junior engineers, helping them advance to mid-level positions
+• Technologies: Python, Node.js, React, PostgreSQL, Redis, AWS, Docker, Kubernetes
+
+Software Engineer | StartUp Solutions | San Francisco, CA
+June 2019 - December 2020
+• Developed full-stack features for B2B SaaS platform with 10,000+ users
+• Implemented CI/CD pipeline reducing deployment time from 2 hours to 15 minutes
+• Built RESTful APIs and integrated third-party services (Stripe, SendGrid, Auth0)
+• Collaborated with product team to define technical requirements and roadmap
+• Increased test coverage from 45% to 85% through comprehensive unit and integration tests
+• Technologies: JavaScript, React, Express.js, MongoDB, Git, Jenkins
+
+Junior Developer | WebDev Co. | Palo Alto, CA
+July 2018 - May 2019
+• Contributed to development of e-commerce platform processing $1M+ monthly transactions
+• Fixed 50+ bugs and implemented 20+ feature requests
+• Participated in Agile ceremonies and code reviews
+• Technologies: JavaScript, jQuery, PHP, MySQL
+
+EDUCATION
+
+Bachelor of Science in Computer Science | Stanford University | Stanford, CA
+Graduated: May 2018 | GPA: 3.7/4.0
+Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering
+
+TECHNICAL SKILLS
+
+Languages: Python, JavaScript, TypeScript, Java, SQL
+Frontend: React, Vue.js, HTML5, CSS3, Redux
+Backend: Node.js, Express, Django, Flask
+Databases: PostgreSQL, MongoDB, Redis, MySQL
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, Jenkins, Git, CI/CD
+Tools: JIRA, Confluence, Postman, Datadog
+
+CERTIFICATIONS
+
+AWS Certified Solutions Architect - Associate | Amazon Web Services | 2022
+Certified Kubernetes Administrator (CKA) | Cloud Native Computing Foundation | 2021
+
+PROJECTS
+
+Open Source Contributions
+• Contributor to popular Python web framework with 10+ merged pull requests
+• Maintained personal open source library with 500+ GitHub stars
+
+Personal Projects
+• Built real-time chat application using WebSockets serving 1,000+ users
+• Created automated stock trading bot using machine learning algorithms
